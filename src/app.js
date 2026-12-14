@@ -1,9 +1,11 @@
 import * as THREE from 'three';
 import { OrbitControls } from './vendor/OrbitControls.js';
 import { createWorld } from './world.js';
+import resumeUrl from './assets/tan-zongyue-resume.pdf?url';
 import { projects } from './projects.js';
 import { createExplorer, animateExplorer } from './models.js';
 const $=s=>document.querySelector(s),reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const resumeLink=document.querySelector('#resume-link');if(resumeLink)resumeLink.href=resumeUrl;
 const scene=new THREE.Scene();scene.background=new THREE.Color('#d7e7f9');scene.fog=new THREE.Fog('#d7e7f9',45,100);
 const camera=new THREE.OrthographicCamera(-16,16,11,-11,.1,130);
 camera.position.set(18,20,25);
