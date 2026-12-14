@@ -6,7 +6,7 @@
 
 ## 本地运行
 
-建议使用与 EdgeOne 构建配置一致的 Node.js 22.11.0。
+建议使用与 Vercel 构建配置一致的 Node.js 22.11.0。
 
 ```sh
 npm install
@@ -24,7 +24,7 @@ npm run preview
 
 `npm ci` 根据提交的锁文件安装依赖。Vite 是构建时依赖，不要在安装前设置 `NODE_ENV=production` 或使用 `--omit=dev`。生产服务器只提供 `dist/` 文件，不需要 Node.js 进程。
 
-## EdgeOne Pages 配置
+## Vercel Pages 配置
 
 | 设置 | 值 |
 | --- | --- |
@@ -36,7 +36,7 @@ npm run preview
 | Node.js | `22.11.0` |
 | 环境变量 | 无必需项 |
 
-项目根目录的 `edgeone.json` 已配置构建、缓存响应头及 SPA 回退。完整步骤见 [部署说明](docs/DEPLOY-EDGEONE.md)。
+项目根目录的 `vercel.json` 已配置构建、缓存响应头及 SPA 回退。完整步骤见 [部署说明](docs/DEPLOY-VERCEL.md)。
 
 ## 仓库结构
 
@@ -64,7 +64,7 @@ licenses/                   Three.js MIT 和字体 SIL OFL
 package.json
 package-lock.json
 vite.config.js
-edgeone.json
+vercel.json
 .gitignore
 .nvmrc
 .env.example
